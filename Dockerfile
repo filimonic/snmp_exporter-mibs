@@ -1,5 +1,5 @@
 FROM alpine as mib_downloader
-RUN apk add git ca-certificates make curl
+RUN apk add git ca-certificates make curl sed
 RUN git clone https://github.com/prometheus/snmp_exporter.git /opt/snmp_exporter
 WORKDIR /opt/snmp_exporter/generator
 RUN make mibs
